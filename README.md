@@ -60,4 +60,4 @@ node Query5.js   # Separate Users into own collection, create Tweets_Only
 | Query5.js | 30 | Splits embedded user data into a separate `Users` collection and creates `Tweets_Only` referencing users by `user_id` |
 
 ## AI Disclosure 
-AI helped oprganize the read me into organized sections as well as the setup 
+AI helped oprganize the read me into organized sections as well as the setup of the README and guiding me through downloading MongoDB
